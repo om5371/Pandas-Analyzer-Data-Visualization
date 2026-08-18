@@ -69,6 +69,12 @@ Develop a comprehensive Sales Data Analysis and Visualization tool in Python. Th
 - Provide a menu-driven interface for users to choose options.
 - Allow users to exit the program from the main menu.
 
+## Project Demonstration
+  <a href="">
+    <img src="https://img.shields.io/badge/🎬%20Project%20Video-success?style=for-the-badge">
+  </a>
+</p>
+
 ## Program Flow
 ### 1. Initialization
 - Instantiate the `SalesDataAnalyzer` class.
