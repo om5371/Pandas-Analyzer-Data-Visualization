@@ -71,7 +71,7 @@ Develop a comprehensive Sales Data Analysis and Visualization tool in Python. Th
 
 ## Project Demonstration
   <a href="">
-    <img src="https://img.shields.io/badge/🎬%20Project%20Video-success?style=for-the-badge">
+    <img src="https://img.shields.io/badge/%20Project%20Video-success?style=for-the-badge">
   </a>
 </p>
 
